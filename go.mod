@@ -1,4 +1,4 @@
-module google.golang.org/adk
+module go.ibnfadl.com/adk
 
 go 1.25.0
 
