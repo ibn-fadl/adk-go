@@ -21,13 +21,13 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/llminternal/googlellm"
-	"google.golang.org/adk/internal/toolinternal/toolutils"
-	"google.golang.org/adk/internal/utils"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/llminternal/googlellm"
+	"go.ibnfadl.com/adk/internal/toolinternal/toolutils"
+	"go.ibnfadl.com/adk/internal/utils"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
 )
 
 const (

@@ -19,8 +19,8 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
 )
 
 // EventActions represent a data model for session.EventActions

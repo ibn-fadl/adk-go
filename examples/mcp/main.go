@@ -27,13 +27,13 @@ import (
 	"golang.org/x/oauth2"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/full"
-	"google.golang.org/adk/model/gemini"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/mcptoolset"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/full"
+	"go.ibnfadl.com/adk/model/gemini"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/mcptoolset"
 )
 
 // This example demonstrates 2 ways to use MCP tools with ADK:

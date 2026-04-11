@@ -28,8 +28,8 @@ import (
 	"sync"
 	"text/template"
 
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/tool"
 
 	_ "embed"
 )

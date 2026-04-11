@@ -29,9 +29,9 @@ import (
 	semconv "go.opentelemetry.io/otel/semconv/v1.36.0"
 	"go.opentelemetry.io/otel/trace"
 
-	"google.golang.org/adk/internal/version"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/internal/version"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
 )
 
 const (
@@ -42,10 +42,12 @@ const (
 )
 
 var (
-	gcpVertexAgentToolCallArgsName = attribute.Key("gcp.vertex.agent.tool_call_args")
-	gcpVertexAgentEventID          = attribute.Key("gcp.vertex.agent.event_id")
-	gcpVertexAgentToolResponseName = attribute.Key("gcp.vertex.agent.tool_response")
-	gcpVertexAgentInvocationID     = attribute.Key("gcp.vertex.agent.invocation_id")
+	gcpVertexAgentToolCallArgsName        = attribute.Key("gcp.vertex.agent.tool_call_args")
+	gcpVertexAgentEventID                 = attribute.Key("gcp.vertex.agent.event_id")
+	gcpVertexAgentToolResponseName        = attribute.Key("gcp.vertex.agent.tool_response")
+	gcpVertexAgentInvocationID            = attribute.Key("gcp.vertex.agent.invocation_id")
+	genAIUsageCacheReadInputTokens        = attribute.Key("gen_ai.usage.cache_read.input_tokens")
+	genAIUsageExperimentalReasoningTokens = attribute.Key("gen_ai.usage.experimental.reasoning_tokens")
 )
 
 // tracer is the tracer instance for ADK go.
@@ -125,6 +127,8 @@ func TraceGenerateContentResult(span trace.Span, params TraceGenerateContentResu
 		span.SetAttributes(
 			semconv.GenAIUsageInputTokens(int(params.Response.UsageMetadata.PromptTokenCount)),
 			semconv.GenAIUsageOutputTokens(int(params.Response.UsageMetadata.CandidatesTokenCount)),
+			genAIUsageCacheReadInputTokens.Int(int(params.Response.UsageMetadata.CachedContentTokenCount)),
+			genAIUsageExperimentalReasoningTokens.Int(int(params.Response.UsageMetadata.ThoughtsTokenCount)),
 		)
 	}
 }

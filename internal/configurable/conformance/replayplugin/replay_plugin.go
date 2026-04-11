@@ -45,13 +45,13 @@ import (
 	"google.golang.org/genai"
 	"gopkg.in/yaml.v3"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/configurable/conformance/replayplugin/recording"
-	"google.golang.org/adk/internal/toolinternal"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/configurable/conformance/replayplugin/recording"
+	"go.ibnfadl.com/adk/internal/toolinternal"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
 )
 
 // New creates an instance of the replay plugin.

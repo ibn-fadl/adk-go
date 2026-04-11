@@ -21,16 +21,16 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/toolinternal"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/agenttool"
-	"google.golang.org/adk/tool/functiontool"
-	"google.golang.org/adk/tool/geminitool"
-	"google.golang.org/adk/tool/loadartifactstool"
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/toolinternal"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/agenttool"
+	"go.ibnfadl.com/adk/tool/functiontool"
+	"go.ibnfadl.com/adk/tool/geminitool"
+	"go.ibnfadl.com/adk/tool/loadartifactstool"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 func TestTypes(t *testing.T) {

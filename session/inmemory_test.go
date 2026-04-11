@@ -21,8 +21,8 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/session/session_test"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/session/session_test"
 )
 
 func Test_inMemoryService(t *testing.T) {

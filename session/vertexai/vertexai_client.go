@@ -30,8 +30,8 @@ import (
 	"google.golang.org/protobuf/types/known/structpb"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
 
 	aiplatform "cloud.google.com/go/aiplatform/apiv1beta1"
 	aiplatformpb "cloud.google.com/go/aiplatform/apiv1beta1/aiplatformpb"

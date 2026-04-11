@@ -30,12 +30,12 @@ import (
 	"github.com/google/go-cmp/cmp/cmpopts"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/utils"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/utils"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/session"
 )
 
 type testQueue struct {

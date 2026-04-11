@@ -25,8 +25,8 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/model/gemini"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/model/gemini"
 )
 
 const (

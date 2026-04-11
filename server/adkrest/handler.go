@@ -15,6 +15,7 @@
 package adkrest
 
 import (
+	"fmt"
 	"net/http"
 	"time"
 
@@ -22,19 +23,24 @@ import (
 	sdklog "go.opentelemetry.io/otel/sdk/log"
 	"go.opentelemetry.io/otel/sdk/trace"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/artifact"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/server/adkrest/controllers"
-	"google.golang.org/adk/server/adkrest/internal/routers"
-	"google.golang.org/adk/server/adkrest/internal/services"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/artifact"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/server/adkrest/controllers"
+	"go.ibnfadl.com/adk/server/adkrest/internal/routers"
+	"go.ibnfadl.com/adk/server/adkrest/internal/services"
+	"go.ibnfadl.com/adk/session"
 )
 
 // NewServer creates a new ADK REST API server which implements [http.Handler] interface.
 func NewServer(cfg ServerConfig) (*Server, error) {
-	debugTelemetry := services.NewDebugTelemetry()
+	debugTelemetry, err := services.NewDebugTelemetryWithConfig(&services.DebugTelemetryConfig{
+		TraceCapacity: cfg.DebugConfig.TraceCapacity,
+	})
+	if err != nil {
+		return nil, fmt.Errorf("failed to create debug telemetry service: %w", err)
+	}
 
 	router := mux.NewRouter().StrictSlash(true)
 	// TODO: Allow taking a prefix to allow customizing the path
@@ -61,6 +67,14 @@ type ServerConfig struct {
 	ArtifactService artifact.Service
 	SSEWriteTimeout time.Duration
 	PluginConfig    runner.PluginConfig
+	DebugConfig     *DebugTelemetryConfig
+}
+
+// DebugTelemetryConfig contains parameters for the debug telemetry.
+type DebugTelemetryConfig struct {
+	// Maximum number of traces to keep in memory.
+	// If <= 0, the default capacity 10_000 is used.
+	TraceCapacity int
 }
 
 // Server is an HTTP server that serves the ADK REST API.

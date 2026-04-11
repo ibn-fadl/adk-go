@@ -17,7 +17,7 @@ package recording
 import (
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/model"
+	"go.ibnfadl.com/adk/model"
 )
 
 // Recordings represents all recordings in chronological order.

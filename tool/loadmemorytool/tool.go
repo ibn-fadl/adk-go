@@ -22,12 +22,12 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/internal/toolinternal"
-	"google.golang.org/adk/internal/toolinternal/toolutils"
-	"google.golang.org/adk/internal/utils"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/internal/toolinternal"
+	"go.ibnfadl.com/adk/internal/toolinternal/toolutils"
+	"go.ibnfadl.com/adk/internal/utils"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/tool"
 )
 
 const memoryInstructions = `You have memory. You can use it to answer questions. If any questions need

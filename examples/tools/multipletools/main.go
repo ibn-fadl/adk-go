@@ -23,16 +23,16 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/full"
-	"google.golang.org/adk/model/gemini"
-	"google.golang.org/adk/telemetry"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/agenttool"
-	"google.golang.org/adk/tool/functiontool"
-	"google.golang.org/adk/tool/geminitool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/full"
+	"go.ibnfadl.com/adk/model/gemini"
+	"go.ibnfadl.com/adk/telemetry"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/agenttool"
+	"go.ibnfadl.com/adk/tool/functiontool"
+	"go.ibnfadl.com/adk/tool/geminitool"
 )
 
 // Package main demonstrates a workaround for using multiple tool types (e.g.,

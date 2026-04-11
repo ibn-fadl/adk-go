@@ -20,9 +20,9 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/internal/toolinternal"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/tool/geminitool"
+	"go.ibnfadl.com/adk/internal/toolinternal"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/tool/geminitool"
 )
 
 func TestGeminiTool_ProcessRequest(t *testing.T) {

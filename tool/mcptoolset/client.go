@@ -24,7 +24,7 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"google.golang.org/adk/internal/version"
+	"go.ibnfadl.com/adk/internal/version"
 )
 
 // MCPClient abstracts MCP session operations for easier connection management.

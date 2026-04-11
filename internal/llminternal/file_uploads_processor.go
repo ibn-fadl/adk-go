@@ -17,10 +17,10 @@ package llminternal
 import (
 	"iter"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/llminternal/googlellm"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/llminternal/googlellm"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
 )
 
 // The Gemini API (non-Vertex) backend does not support the display_name parameter for file uploads,

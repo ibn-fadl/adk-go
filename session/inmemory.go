@@ -29,7 +29,7 @@ import (
 	"rsc.io/omap"
 	"rsc.io/ordered"
 
-	"google.golang.org/adk/internal/sessionutils"
+	"go.ibnfadl.com/adk/internal/sessionutils"
 )
 
 type stateMap map[string]any

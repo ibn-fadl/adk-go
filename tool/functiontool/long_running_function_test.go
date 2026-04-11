@@ -23,11 +23,11 @@ import (
 	"github.com/google/go-cmp/cmp/cmpopts"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/internal/testutil"
-	"google.golang.org/adk/internal/toolinternal"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/functiontool"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/internal/testutil"
+	"go.ibnfadl.com/adk/internal/toolinternal"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/functiontool"
 )
 
 func TestNewLongRunningFunctionTool(t *testing.T) {

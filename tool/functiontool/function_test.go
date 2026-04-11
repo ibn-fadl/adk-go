@@ -28,17 +28,17 @@ import (
 	"github.com/google/jsonschema-go/jsonschema"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent/llmagent"
-	icontext "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/internal/testutil"
-	"google.golang.org/adk/internal/toolinternal"
-	"google.golang.org/adk/internal/typeutil"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/model/gemini"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/functiontool"
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	icontext "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/internal/testutil"
+	"go.ibnfadl.com/adk/internal/toolinternal"
+	"go.ibnfadl.com/adk/internal/typeutil"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/model/gemini"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/functiontool"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 type SumArgs struct {

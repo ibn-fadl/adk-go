@@ -21,11 +21,11 @@ import (
 	"github.com/google/go-cmp/cmp"
 	"google.golang.org/genai"
 
-	icontext "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/internal/toolinternal"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
+	icontext "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/internal/toolinternal"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
 )
 
 type mockFunctionTool struct {

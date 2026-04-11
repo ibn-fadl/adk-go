@@ -24,14 +24,14 @@ import (
 	"google.golang.org/genai"
 	"google.golang.org/protobuf/testing/protocmp"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	icontext "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/internal/llminternal"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	icontext "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/internal/llminternal"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 const (

@@ -17,8 +17,8 @@ package memory
 import (
 	"context"
 
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/session"
 )
 
 type Memory struct {

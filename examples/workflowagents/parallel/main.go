@@ -26,12 +26,12 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/workflowagents/parallelagent"
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/full"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/workflowagents/parallelagent"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/full"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
 )
 
 func main() {

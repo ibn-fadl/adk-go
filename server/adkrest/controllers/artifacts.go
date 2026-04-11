@@ -20,8 +20,8 @@ import (
 
 	"github.com/gorilla/mux"
 
-	"google.golang.org/adk/artifact"
-	"google.golang.org/adk/server/adkrest/internal/models"
+	"go.ibnfadl.com/adk/artifact"
+	"go.ibnfadl.com/adk/server/adkrest/internal/models"
 )
 
 // ArtifactsAPIController is the controller for the Artifacts API.

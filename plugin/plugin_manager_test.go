@@ -24,14 +24,14 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/internal/testutil"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/functiontool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/internal/testutil"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/functiontool"
 )
 
 type testCase struct {

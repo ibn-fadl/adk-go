@@ -20,10 +20,10 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	icontext "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/internal/utils"
-	"google.golang.org/adk/model"
+	"go.ibnfadl.com/adk/agent"
+	icontext "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/internal/utils"
+	"go.ibnfadl.com/adk/model"
 )
 
 func TestIdentityRequestProcessor(t *testing.T) {

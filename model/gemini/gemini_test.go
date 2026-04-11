@@ -27,9 +27,9 @@ import (
 	"github.com/google/go-cmp/cmp/cmpopts"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/internal/httprr"
-	"google.golang.org/adk/internal/testutil"
-	"google.golang.org/adk/model"
+	"go.ibnfadl.com/adk/internal/httprr"
+	"go.ibnfadl.com/adk/internal/testutil"
+	"go.ibnfadl.com/adk/model"
 )
 
 //go:generate go test -httprecord=testdata/.*\.httprr

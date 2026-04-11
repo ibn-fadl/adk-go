@@ -23,11 +23,11 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/llminternal"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/llminternal"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/session"
 )
 
 type TestAgentRunner struct {

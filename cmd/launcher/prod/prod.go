@@ -18,11 +18,11 @@
 package prod
 
 import (
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/universal"
-	"google.golang.org/adk/cmd/launcher/web"
-	"google.golang.org/adk/cmd/launcher/web/a2a"
-	"google.golang.org/adk/cmd/launcher/web/api"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/universal"
+	"go.ibnfadl.com/adk/cmd/launcher/web"
+	"go.ibnfadl.com/adk/cmd/launcher/web/a2a"
+	"go.ibnfadl.com/adk/cmd/launcher/web/api"
 )
 
 // NewLauncher returns a launcher capable of serving ADK REST API and A2A.

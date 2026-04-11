@@ -22,11 +22,11 @@ import (
 	"github.com/a2aproject/a2a-go/a2a"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	icontext "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/internal/converters"
-	"google.golang.org/adk/server/adka2a"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	icontext "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/internal/converters"
+	"go.ibnfadl.com/adk/server/adka2a"
+	"go.ibnfadl.com/adk/session"
 )
 
 type artifactAggregation struct {

@@ -25,11 +25,11 @@ import (
 	"golang.org/x/sync/errgroup"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/toolinternal/toolutils"
-	"google.golang.org/adk/internal/utils"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/toolinternal/toolutils"
+	"go.ibnfadl.com/adk/internal/utils"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/tool"
 )
 
 // artifactsTool is a tool that loads artifacts and adds them to the session.

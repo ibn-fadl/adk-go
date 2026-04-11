@@ -16,8 +16,8 @@
 package main
 
 import (
-	_ "google.golang.org/adk/cmd/adkgo/internal/deploy/cloudrun"
-	"google.golang.org/adk/cmd/adkgo/internal/root"
+	_ "go.ibnfadl.com/adk/cmd/adkgo/internal/deploy/cloudrun"
+	"go.ibnfadl.com/adk/cmd/adkgo/internal/root"
 )
 
 func main() {

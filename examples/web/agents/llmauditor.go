@@ -20,10 +20,10 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/agent/workflowagents/sequentialagent"
-	"google.golang.org/adk/model"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/agent/workflowagents/sequentialagent"
+	"go.ibnfadl.com/adk/model"
 )
 
 const EndMark = "---END-OF-EDIT---"

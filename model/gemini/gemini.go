@@ -25,11 +25,11 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/internal/llminternal"
-	"google.golang.org/adk/internal/llminternal/converters"
-	"google.golang.org/adk/internal/llminternal/googlellm"
-	"google.golang.org/adk/internal/version"
-	"google.golang.org/adk/model"
+	"go.ibnfadl.com/adk/internal/llminternal"
+	"go.ibnfadl.com/adk/internal/llminternal/converters"
+	"go.ibnfadl.com/adk/internal/llminternal/googlellm"
+	"go.ibnfadl.com/adk/internal/version"
+	"go.ibnfadl.com/adk/model"
 )
 
 // TODO: test coverage

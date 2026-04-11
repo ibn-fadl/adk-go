@@ -27,13 +27,13 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/functiontool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/functiontool"
 )
 
 // FakeLLM is a mock implementation of model.LLM for testing.

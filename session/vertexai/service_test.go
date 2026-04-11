@@ -27,8 +27,8 @@ import (
 	"google.golang.org/api/option"
 	"google.golang.org/grpc"
 
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/session/session_test"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/session/session_test"
 )
 
 const (

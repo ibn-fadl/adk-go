@@ -21,12 +21,12 @@ import (
 	"net/http"
 	"time"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/artifact"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/server/adkrest/internal/models"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/artifact"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/server/adkrest/internal/models"
+	"go.ibnfadl.com/adk/session"
 )
 
 // RuntimeAPIController is the controller for the Runtime API.

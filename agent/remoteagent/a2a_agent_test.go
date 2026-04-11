@@ -34,13 +34,13 @@ import (
 	"github.com/google/go-cmp/cmp/cmpopts"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	icontext "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/internal/utils"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/server/adka2a"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	icontext "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/internal/utils"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/server/adka2a"
+	"go.ibnfadl.com/adk/session"
 )
 
 type mockA2AExecutor struct {

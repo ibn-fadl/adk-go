@@ -16,16 +16,17 @@
 package full
 
 import (
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/console"
-	"google.golang.org/adk/cmd/launcher/universal"
-	"google.golang.org/adk/cmd/launcher/web"
-	"google.golang.org/adk/cmd/launcher/web/a2a"
-	"google.golang.org/adk/cmd/launcher/web/api"
-	"google.golang.org/adk/cmd/launcher/web/webui"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/console"
+	"go.ibnfadl.com/adk/cmd/launcher/universal"
+	"go.ibnfadl.com/adk/cmd/launcher/web"
+	"go.ibnfadl.com/adk/cmd/launcher/web/a2a"
+	"go.ibnfadl.com/adk/cmd/launcher/web/api"
+	"go.ibnfadl.com/adk/cmd/launcher/web/triggers/pubsub"
+	"go.ibnfadl.com/adk/cmd/launcher/web/webui"
 )
 
 // NewLauncher returnes the most versatile universal launcher with all options built-in.
 func NewLauncher() launcher.Launcher {
-	return universal.NewLauncher(console.NewLauncher(), web.NewLauncher(webui.NewLauncher(), a2a.NewLauncher(), api.NewLauncher()))
+	return universal.NewLauncher(console.NewLauncher(), web.NewLauncher(webui.NewLauncher(), a2a.NewLauncher(), pubsub.NewLauncher(), api.NewLauncher()))
 }

@@ -20,7 +20,7 @@ import (
 
 	"github.com/mitchellh/mapstructure"
 
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/session"
 )
 
 // Session represents an agent's session.

@@ -21,14 +21,14 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/agent/workflowagents/loopagent"
-	"google.golang.org/adk/agent/workflowagents/parallelagent"
-	"google.golang.org/adk/agent/workflowagents/sequentialagent"
-	"google.golang.org/adk/internal/llminternal/googlellm"
-	"google.golang.org/adk/model/gemini"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/agent/workflowagents/loopagent"
+	"go.ibnfadl.com/adk/agent/workflowagents/parallelagent"
+	"go.ibnfadl.com/adk/agent/workflowagents/sequentialagent"
+	"go.ibnfadl.com/adk/internal/llminternal/googlellm"
+	"go.ibnfadl.com/adk/model/gemini"
+	"go.ibnfadl.com/adk/tool"
 )
 
 // codeConfig represents a reference to a function or callback.

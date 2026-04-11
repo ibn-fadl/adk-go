@@ -20,8 +20,8 @@ import (
 
 	"github.com/modelcontextprotocol/go-sdk/mcp"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/tool"
 )
 
 // New returns MCP ToolSet.

@@ -29,11 +29,11 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	iremoteagent "google.golang.org/adk/internal/agent/remoteagent"
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	iremoteagent "go.ibnfadl.com/adk/internal/agent/remoteagent"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/session"
 )
 
 // BeforeExecuteCallback is the callback which will be called before an execution is started.

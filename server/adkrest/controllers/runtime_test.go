@@ -18,8 +18,8 @@ import (
 	"testing"
 	"time"
 
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/runner"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/runner"
 )
 
 func TestNewRuntimeAPIController_PluginsAssignment(t *testing.T) {

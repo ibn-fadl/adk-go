@@ -19,8 +19,8 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/artifact"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/artifact"
 )
 
 // Artifacts implements Artifacts

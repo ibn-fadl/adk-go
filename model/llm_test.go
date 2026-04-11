@@ -20,8 +20,8 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/internal/llminternal/converters"
-	"google.golang.org/adk/model"
+	"go.ibnfadl.com/adk/internal/llminternal/converters"
+	"go.ibnfadl.com/adk/model"
 )
 
 const (

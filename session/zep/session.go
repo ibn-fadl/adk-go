@@ -9,8 +9,8 @@ import (
 	"github.com/getzep/zep-go/v3"
 	"github.com/getzep/zep-go/v3/client"
 
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
 	"google.golang.org/genai"
 )
 

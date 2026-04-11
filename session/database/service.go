@@ -25,7 +25,7 @@ import (
 	"github.com/google/uuid"
 	"gorm.io/gorm"
 
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/session"
 )
 
 // databaseService is an database implementation of sessionService.Service.

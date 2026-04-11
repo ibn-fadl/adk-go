@@ -17,7 +17,7 @@ package converters
 import (
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/model"
+	"go.ibnfadl.com/adk/model"
 )
 
 func Genai2LLMResponse(res *genai.GenerateContentResponse) *model.LLMResponse {

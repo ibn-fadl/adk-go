@@ -24,11 +24,11 @@ import (
 
 	"github.com/gorilla/mux"
 
-	"google.golang.org/adk/cmd/launcher"
-	weblauncher "google.golang.org/adk/cmd/launcher/web"
-	"google.golang.org/adk/internal/cli/util"
-	"google.golang.org/adk/server/adkrest"
-	"google.golang.org/adk/telemetry"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	weblauncher "go.ibnfadl.com/adk/cmd/launcher/web"
+	"go.ibnfadl.com/adk/internal/cli/util"
+	"go.ibnfadl.com/adk/server/adkrest"
+	"go.ibnfadl.com/adk/telemetry"
 )
 
 // apiConfig contains parametres for lauching ADK REST API

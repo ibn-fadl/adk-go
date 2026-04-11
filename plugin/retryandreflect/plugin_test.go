@@ -19,7 +19,7 @@ import (
 	"strings"
 	"testing"
 
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/tool"
 )
 
 type mockTool struct {

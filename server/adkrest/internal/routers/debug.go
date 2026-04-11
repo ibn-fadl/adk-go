@@ -17,7 +17,7 @@ package routers
 import (
 	"net/http"
 
-	"google.golang.org/adk/server/adkrest/controllers"
+	"go.ibnfadl.com/adk/server/adkrest/controllers"
 )
 
 // DebugAPIRouter defines the routes for the Debug API.

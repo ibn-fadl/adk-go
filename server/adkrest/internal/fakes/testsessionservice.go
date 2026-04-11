@@ -22,7 +22,7 @@ import (
 	"iter"
 	"time"
 
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/session"
 )
 
 type TestState map[string]any

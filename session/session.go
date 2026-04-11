@@ -21,8 +21,8 @@ import (
 
 	"github.com/google/uuid"
 
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 // Session represents a series of interactions between a user and agents.

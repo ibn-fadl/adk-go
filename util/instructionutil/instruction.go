@@ -18,9 +18,9 @@ package instructionutil
 import (
 	"fmt"
 
-	"google.golang.org/adk/agent"
-	icontext "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/internal/llminternal"
+	"go.ibnfadl.com/adk/agent"
+	icontext "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/internal/llminternal"
 )
 
 // InjectSessionState populates values in the instruction template, e.g. state,

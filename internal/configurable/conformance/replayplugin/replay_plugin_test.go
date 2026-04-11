@@ -24,13 +24,13 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/configurable/conformance/replayplugin"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/configurable/conformance/replayplugin"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 // TestReplayPlugin verifies the plugin's callback behavior and replay functionality.

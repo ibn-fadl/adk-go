@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"sort"
 
-	"google.golang.org/adk/agent"
+	"go.ibnfadl.com/adk/agent"
 )
 
 type conformanceAgentLoader struct {

@@ -17,7 +17,7 @@ package replayplugin
 import (
 	"sync"
 
-	"google.golang.org/adk/internal/configurable/conformance/replayplugin/recording"
+	"go.ibnfadl.com/adk/internal/configurable/conformance/replayplugin/recording"
 )
 
 // invocationReplayState tracks per-invocation replay state to isolate concurrent runs.

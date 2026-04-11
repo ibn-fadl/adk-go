@@ -21,9 +21,9 @@ import (
 	"github.com/a2aproject/a2a-go/a2a"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/server/adka2a"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/server/adka2a"
+	"go.ibnfadl.com/adk/session"
 )
 
 type userFunctionCall struct {

@@ -27,17 +27,17 @@ import (
 	"github.com/a2aproject/a2a-go/a2asrv"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/agent/remoteagent"
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/full"
-	"google.golang.org/adk/model/gemini"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/server/adka2a"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/geminitool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/agent/remoteagent"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/full"
+	"go.ibnfadl.com/adk/model/gemini"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/server/adka2a"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/geminitool"
 )
 
 // newWeatherAgent creates a simple LLM-agent as in the quickstart example.

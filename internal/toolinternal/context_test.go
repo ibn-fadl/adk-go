@@ -17,9 +17,9 @@ package toolinternal
 import (
 	"testing"
 
-	"google.golang.org/adk/agent"
-	contextinternal "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	contextinternal "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/session"
 )
 
 func TestToolContext(t *testing.T) {

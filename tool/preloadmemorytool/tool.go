@@ -26,10 +26,10 @@ import (
 	"strings"
 	"time"
 
-	"google.golang.org/adk/internal/utils"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/internal/utils"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/tool"
 )
 
 const preloadInstructions = `The following content is from your previous conversations with the user.

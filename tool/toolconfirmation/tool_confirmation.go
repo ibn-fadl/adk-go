@@ -21,7 +21,7 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/internal/converters"
+	"go.ibnfadl.com/adk/internal/converters"
 )
 
 // FunctionCallName defines the specific name for the FunctionCall event

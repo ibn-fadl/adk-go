@@ -24,7 +24,7 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/internal/httprr"
+	"go.ibnfadl.com/adk/internal/httprr"
 )
 
 // NewGeminiTransport returns the genai.ClientConfig configured for record and replay.

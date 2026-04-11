@@ -22,14 +22,14 @@ import (
 	"os"
 	"path/filepath"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/full"
-	"google.golang.org/adk/internal/configurable"
-	"google.golang.org/adk/internal/configurable/conformance"
-	"google.golang.org/adk/internal/configurable/conformance/replayplugin"
-	"google.golang.org/adk/plugin"
-	"google.golang.org/adk/runner"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/full"
+	"go.ibnfadl.com/adk/internal/configurable"
+	"go.ibnfadl.com/adk/internal/configurable/conformance"
+	"go.ibnfadl.com/adk/internal/configurable/conformance/replayplugin"
+	"go.ibnfadl.com/adk/plugin"
+	"go.ibnfadl.com/adk/runner"
 )
 
 func main() {

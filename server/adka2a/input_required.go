@@ -24,7 +24,7 @@ import (
 	"github.com/a2aproject/a2a-go/log"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/session"
 )
 
 type inputRequiredProcessor struct {

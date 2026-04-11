@@ -21,8 +21,8 @@ import (
 
 	"github.com/gorilla/mux"
 
-	"google.golang.org/adk/server/adkrest/internal/models"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/server/adkrest/internal/models"
+	"go.ibnfadl.com/adk/session"
 )
 
 // TODO: Confirm error handling and target semantic for REST API.

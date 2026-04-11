@@ -21,9 +21,9 @@ import (
 	"math"
 	"regexp"
 
-	"google.golang.org/adk/internal/configurable"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/functiontool"
+	"go.ibnfadl.com/adk/internal/configurable"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/functiontool"
 )
 
 type ValidateEmailArgs struct {

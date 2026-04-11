@@ -21,13 +21,13 @@ import (
 	"github.com/google/uuid"
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/artifact"
-	contextinternal "google.golang.org/adk/internal/context"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/artifact"
+	contextinternal "go.ibnfadl.com/adk/internal/context"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 type internalArtifacts struct {

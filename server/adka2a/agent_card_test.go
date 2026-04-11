@@ -20,14 +20,14 @@ import (
 	"github.com/a2aproject/a2a-go/a2a"
 	"github.com/google/go-cmp/cmp"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/agent/llmagent"
-	"google.golang.org/adk/agent/workflowagents/loopagent"
-	"google.golang.org/adk/agent/workflowagents/parallelagent"
-	"google.golang.org/adk/agent/workflowagents/sequentialagent"
-	"google.golang.org/adk/tool"
-	"google.golang.org/adk/tool/geminitool"
-	"google.golang.org/adk/tool/loadartifactstool"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/agent/llmagent"
+	"go.ibnfadl.com/adk/agent/workflowagents/loopagent"
+	"go.ibnfadl.com/adk/agent/workflowagents/parallelagent"
+	"go.ibnfadl.com/adk/agent/workflowagents/sequentialagent"
+	"go.ibnfadl.com/adk/tool"
+	"go.ibnfadl.com/adk/tool/geminitool"
+	"go.ibnfadl.com/adk/tool/loadartifactstool"
 )
 
 func must[T agent.Agent](a T, err error) T {

@@ -25,10 +25,10 @@ import (
 
 	"github.com/gorilla/mux"
 
-	"google.golang.org/adk/cmd/launcher"
-	weblauncher "google.golang.org/adk/cmd/launcher/web"
-	"google.golang.org/adk/internal/cli/util"
-	"google.golang.org/adk/server/adkrest/controllers"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	weblauncher "go.ibnfadl.com/adk/cmd/launcher/web"
+	"go.ibnfadl.com/adk/internal/cli/util"
+	"go.ibnfadl.com/adk/server/adkrest/controllers"
 )
 
 // webUIConfig contains parameters for launching ADK Web UI

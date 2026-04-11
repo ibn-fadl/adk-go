@@ -17,8 +17,8 @@ package artifact_test
 import (
 	"testing"
 
-	"google.golang.org/adk/artifact"
-	"google.golang.org/adk/internal/artifact/tests"
+	"go.ibnfadl.com/adk/artifact"
+	"go.ibnfadl.com/adk/internal/artifact/tests"
 )
 
 func TestInMemoryArtifactService(t *testing.T) {

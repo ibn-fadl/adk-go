@@ -28,9 +28,9 @@ import (
 	"github.com/google/go-cmp/cmp/cmpopts"
 	"github.com/gorilla/mux"
 
-	"google.golang.org/adk/server/adkrest/controllers"
-	"google.golang.org/adk/server/adkrest/internal/fakes"
-	"google.golang.org/adk/server/adkrest/internal/models"
+	"go.ibnfadl.com/adk/server/adkrest/controllers"
+	"go.ibnfadl.com/adk/server/adkrest/internal/fakes"
+	"go.ibnfadl.com/adk/server/adkrest/internal/models"
 )
 
 func TestGetSession(t *testing.T) {

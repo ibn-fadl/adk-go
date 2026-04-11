@@ -24,12 +24,12 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/internal/toolinternal/toolutils"
-	"google.golang.org/adk/memory"
-	"google.golang.org/adk/model"
-	"google.golang.org/adk/session"
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/internal/toolinternal/toolutils"
+	"go.ibnfadl.com/adk/memory"
+	"go.ibnfadl.com/adk/model"
+	"go.ibnfadl.com/adk/session"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 // ErrConfirmationRequired indicates that the tool requires confirmation.

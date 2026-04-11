@@ -24,11 +24,11 @@ import (
 	"github.com/a2aproject/a2a-go/a2asrv"
 	"github.com/gorilla/mux"
 
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/web"
-	"google.golang.org/adk/internal/cli/util"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/server/adka2a"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/web"
+	"go.ibnfadl.com/adk/internal/cli/util"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/server/adka2a"
 )
 
 // apiPath is a suffix used to build an A2A invocation URL

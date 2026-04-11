@@ -18,7 +18,7 @@ import (
 	"context"
 	"fmt"
 
-	"google.golang.org/adk/agent"
+	"go.ibnfadl.com/adk/agent"
 )
 
 type Map map[string]agent.Agent

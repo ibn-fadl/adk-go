@@ -29,13 +29,13 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
-	"google.golang.org/adk/cmd/launcher"
-	"google.golang.org/adk/cmd/launcher/internal/telemetry"
-	"google.golang.org/adk/cmd/launcher/universal"
-	"google.golang.org/adk/internal/cli/util"
-	"google.golang.org/adk/runner"
-	"google.golang.org/adk/session"
+	"go.ibnfadl.com/adk/agent"
+	"go.ibnfadl.com/adk/cmd/launcher"
+	"go.ibnfadl.com/adk/cmd/launcher/internal/telemetry"
+	"go.ibnfadl.com/adk/cmd/launcher/universal"
+	"go.ibnfadl.com/adk/internal/cli/util"
+	"go.ibnfadl.com/adk/runner"
+	"go.ibnfadl.com/adk/session"
 )
 
 // consoleConfig contains command-line params for console launcher

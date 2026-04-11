@@ -20,7 +20,7 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/agent"
+	"go.ibnfadl.com/adk/agent"
 )
 
 func TestNew(t *testing.T) {

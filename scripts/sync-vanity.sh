@@ -40,6 +40,9 @@ fi
 # Using sed with compatible syntax for Darwin/BSD
 sed -i '' '1s|^module .*|module go.ibnfadl.com/adk|' go.mod
 
+# Global Source Identity Lock: Replace upstream module path with vanity path in all .go files
+find . -name "*.go" -exec sed -i '' 's|google.golang.org/adk|go.ibnfadl.com/adk|g' {} +
+
 # Dependency Sync
 go mod tidy
 

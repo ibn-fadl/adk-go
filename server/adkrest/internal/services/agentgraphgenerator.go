@@ -21,10 +21,10 @@ import (
 
 	"github.com/awalterschulze/gographviz"
 
-	"google.golang.org/adk/agent"
-	agentinternal "google.golang.org/adk/internal/agent"
-	llmagentinternal "google.golang.org/adk/internal/llminternal"
-	"google.golang.org/adk/tool"
+	"go.ibnfadl.com/adk/agent"
+	agentinternal "go.ibnfadl.com/adk/internal/agent"
+	llmagentinternal "go.ibnfadl.com/adk/internal/llminternal"
+	"go.ibnfadl.com/adk/tool"
 )
 
 const (

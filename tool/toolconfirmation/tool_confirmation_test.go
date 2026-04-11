@@ -20,7 +20,7 @@ import (
 
 	"google.golang.org/genai"
 
-	"google.golang.org/adk/tool/toolconfirmation"
+	"go.ibnfadl.com/adk/tool/toolconfirmation"
 )
 
 // --- The Test Suite ---

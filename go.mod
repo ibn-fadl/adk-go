@@ -37,6 +37,11 @@ require (
 )
 
 require (
+	github.com/getzep/zep-go/v3 v3.20.0
+	github.com/hashicorp/golang-lru/v2 v2.0.7
+)
+
+require (
 	cel.dev/expr v0.25.1 // indirect
 	cloud.google.com/go/auth v0.17.0 // indirect
 	cloud.google.com/go/auth/oauth2adapt v0.2.8 // indirect
